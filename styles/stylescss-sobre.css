@@ -1,0 +1,10 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: #d9f3f7;
+  background-image: url("../media/Background.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}

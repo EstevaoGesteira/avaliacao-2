@@ -12,10 +12,12 @@ body {
   align-content: start;
   gap: 24px;
   color: #f4f8ff;
-  background:
-    linear-gradient(135deg, rgba(2, 8, 23, 0.9), rgba(5, 24, 58, 0.72)),
-    url("../media/63a1eae8-f4a8-4e48-838c-11e5f1610bfd.jfif")
-      center / cover fixed;
+  background-color: #d9f3f7;
+  background-image: url("../media/Background.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   font-family: "Segoe UI", Arial, sans-serif;
 }
 
@@ -150,7 +152,7 @@ body > .navbar {
 body > .nome {
   grid-column: 1 / -1;
   margin: 52px 0 0;
-  color: #ffffff;
+  color: #173b5e;
   font-family: "Copperplate", "Copperplate Gothic Bold", Georgia, serif;
   font-size: clamp(2.25rem, 6vw, 4.25rem);
   line-height: 1.1;
@@ -162,7 +164,7 @@ body > .nome {
 body > p {
   grid-column: 1 / -1;
   margin: -8px 0 18px;
-  color: rgba(220, 235, 255, 0.82);
+  color: #49657d;
   font-size: clamp(1rem, 2vw, 1.2rem);
   letter-spacing: 0.04em;
   text-align: center;
