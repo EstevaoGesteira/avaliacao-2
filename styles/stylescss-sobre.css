@@ -1,10 +1,227 @@
 body {
   min-height: 100vh;
   margin: 0;
+  padding: 0 24px 64px;
+  color: #f4f8ff;
+  font-family: "Segoe UI", Arial, sans-serif;
   background-color: #d9f3f7;
   background-image: url("../media/Background.png");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment: fixed;
+}
+
+.sobre {
+  width: min(1120px, 100%);
+  margin: 52px auto 0;
+}
+
+.sobre-intro,
+.portfolio {
+  border: 1px solid rgba(120, 182, 255, 0.28);
+  background: linear-gradient(145deg, rgba(18, 44, 83, 0.88), rgba(7, 18, 39, 0.92));
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.38);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.sobre-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 32px 48px;
+  padding: clamp(28px, 5vw, 56px);
+  border-radius: 22px;
+}
+
+.sobre-cabecalho,
+.sobre-conteudo,
+.sobre-metricas {
+  min-width: 0;
+}
+
+.sobre-selo,
+.portfolio-cabecalho > span,
+.projeto-tipo {
+  color: #79b8ff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.sobre-cabecalho h1,
+.portfolio-cabecalho h2 {
+  margin: 10px 0 14px;
+  color: #ffffff;
+  font-family: "Copperplate", "Copperplate Gothic Bold", Georgia, serif;
+  line-height: 1.12;
+}
+
+.sobre-cabecalho h1 {
+  font-size: clamp(2rem, 5vw, 3.8rem);
+}
+
+.sobre-destaque {
+  margin: 0;
+  color: #bcd2ec;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  line-height: 1.6;
+}
+
+.sobre-conteudo {
+  align-self: center;
+}
+
+.sobre-conteudo p {
+  margin: 0 0 16px;
+  color: rgba(229, 239, 255, 0.82);
+  line-height: 1.75;
+}
+
+.sobre-conteudo p:last-child {
+  margin-bottom: 0;
+}
+
+.sobre-metricas {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(120, 182, 255, 0.18);
+}
+
+.sobre-metricas div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: center;
+}
+
+.sobre-metricas strong {
+  color: #79b8ff;
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+}
+
+.sobre-metricas span {
+  color: #c3d3e8;
+  font-size: 0.92rem;
+}
+
+.portfolio {
+  margin-top: 28px;
+  padding: clamp(28px, 5vw, 48px);
+  border-radius: 22px;
+}
+
+.portfolio-cabecalho {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.portfolio-cabecalho h2 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.portfolio-cabecalho p {
+  margin: 0;
+  color: #b9cbe2;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.projeto-card {
+  overflow: hidden;
+  border: 1px solid rgba(120, 182, 255, 0.22);
+  border-radius: 16px;
+  background: rgba(5, 17, 38, 0.62);
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.projeto-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(92, 162, 255, 0.72);
+  box-shadow: 0 18px 38px rgba(0, 56, 148, 0.28);
+}
+
+.projeto-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 1px solid rgba(120, 182, 255, 0.18);
+}
+
+.projeto-conteudo {
+  padding: 22px;
+}
+
+.projeto-conteudo h3 {
+  margin: 8px 0 10px;
+  color: #ffffff;
+  font-size: 1.22rem;
+}
+
+.projeto-conteudo p {
+  color: rgba(229, 239, 255, 0.78);
+  line-height: 1.65;
+}
+
+.projeto-conteudo ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.projeto-conteudo li {
+  padding: 6px 9px;
+  color: #d6e7ff;
+  background: rgba(53, 132, 255, 0.16);
+  border: 1px solid rgba(120, 182, 255, 0.22);
+  border-radius: 999px;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 980px) {
+  .sobre-intro {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .projeto-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 680px) {
+  body {
+    padding-inline: 16px;
+  }
+
+  .sobre {
+    margin-top: 28px;
+  }
+
+  .sobre-metricas,
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projeto-card:last-child {
+    grid-column: auto;
+  }
+
+  .sobre-metricas {
+    gap: 20px;
+  }
 }
