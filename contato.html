@@ -42,5 +42,159 @@
         </div>
       </div>
     </nav>
+
+    <main class="contact-page">
+      <section class="contact-hero">
+        <span class="contact-eyebrow">Entre em contato</span>
+        <h1>Vamos encontrar a solução certa para sua empresa</h1>
+        <p>
+          Fale com nossa equipe para conhecer soluções em nuvem, servidores,
+          infraestrutura de rede e suporte especializado.
+        </p>
+        <button class="btn contact-cta" type="button" data-bs-toggle="modal" data-bs-target="#budgetModal">
+          Solicitar orçamento
+        </button>
+      </section>
+
+      <section class="contact-grid" aria-label="Informações de contato">
+        <article class="contact-card">
+          <span class="contact-card-icon" aria-hidden="true">@</span>
+          <div>
+            <h2>Email</h2>
+            <p>Envie sua dúvida ou solicitação para nossa equipe.</p>
+            <a href="mailto:contato@kohlersolutions.com.br">contato@kohlersolutions.com.br</a>
+          </div>
+        </article>
+
+        <article class="contact-card">
+          <span class="contact-card-icon" aria-hidden="true">☎</span>
+          <div>
+            <h2>Telefone</h2>
+            <p>Atendimento comercial de segunda a sexta, das 8h às 18h.</p>
+            <a href="tel:+551140001234">+55 (11) 4000-1234</a>
+          </div>
+        </article>
+
+        <article class="contact-card">
+          <span class="contact-card-icon" aria-hidden="true">◉</span>
+          <div>
+            <h2>WhatsApp</h2>
+            <p>Converse com um especialista e receba um atendimento rápido.</p>
+            <a href="https://wa.me/5511999991234" target="_blank" rel="noopener noreferrer">+55 (11) 99999-1234</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="contact-hours">
+        <div>
+          <h2>Horário de atendimento</h2>
+          <p>Segunda a sexta: 8h às 18h</p>
+          <p>Sábado: 9h às 13h</p>
+        </div>
+        <p class="contact-note">
+          Os telefones e o endereço de email apresentados são fictícios e servem
+          apenas como exemplo para esta página.
+        </p>
+      </section>
+    </main>
+
+    <div class="modal fade" id="budgetModal" tabindex="-1" aria-labelledby="budgetModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+        <div class="modal-content budget-modal">
+          <div class="modal-header">
+            <div>
+              <span class="contact-eyebrow">Solicitação de orçamento</span>
+              <h2 class="modal-title" id="budgetModalLabel">Conte-nos sobre sua empresa</h2>
+            </div>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+          </div>
+
+          <form class="budget-form">
+            <div class="modal-body">
+              <p class="form-introduction">
+                Preencha os dados abaixo para que nossa equipe possa preparar uma
+                proposta adequada às necessidades do seu negócio.
+              </p>
+
+              <fieldset>
+                <legend>Dados da empresa</legend>
+                <div class="form-grid">
+                  <div class="form-field">
+                    <label for="company-name">Razão social</label>
+                    <input id="company-name" name="company-name" type="text" required>
+                  </div>
+                  <div class="form-field">
+                    <label for="trade-name">Nome fantasia</label>
+                    <input id="trade-name" name="trade-name" type="text">
+                  </div>
+                  <div class="form-field">
+                    <label for="cnpj">CNPJ</label>
+                    <input id="cnpj" name="cnpj" type="text" inputmode="numeric" placeholder="00.000.000/0000-00" required>
+                  </div>
+                  <div class="form-field">
+                    <label for="industry">Segmento</label>
+                    <input id="industry" name="industry" type="text" placeholder="Ex.: varejo, saúde, educação" required>
+                  </div>
+                  <div class="form-field">
+                    <label for="company-size">Número de funcionários</label>
+                    <select id="company-size" name="company-size" required>
+                      <option value="" selected disabled>Selecione uma faixa</option>
+                      <option value="1-10">1 a 10</option>
+                      <option value="11-50">11 a 50</option>
+                      <option value="51-200">51 a 200</option>
+                      <option value="201-500">201 a 500</option>
+                      <option value="501+">Mais de 500</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label for="website">Site da empresa</label>
+                    <input id="website" name="website" type="url" placeholder="https://www.exemplo.com.br">
+                  </div>
+                  <div class="form-field form-field-wide">
+                    <label for="address">Endereço completo</label>
+                    <input id="address" name="address" type="text" placeholder="Rua, número, bairro, cidade, estado e CEP" required>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>Responsável pelo contato</legend>
+                <div class="form-grid">
+                  <div class="form-field">
+                    <label for="contact-name">Nome completo</label>
+                    <input id="contact-name" name="contact-name" type="text" required>
+                  </div>
+                  <div class="form-field">
+                    <label for="position">Cargo</label>
+                    <input id="position" name="position" type="text" required>
+                  </div>
+                  <div class="form-field">
+                    <label for="contact-email">Email</label>
+                    <input id="contact-email" name="contact-email" type="email" required>
+                  </div>
+                  <div class="form-field">
+                    <label for="contact-phone">Telefone ou WhatsApp</label>
+                    <input id="contact-phone" name="contact-phone" type="tel" inputmode="tel" required>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>Serviço desejado</legend>
+                <div class="form-field">
+                  <label for="service-description">Descreva o serviço que você precisa</label>
+                  <textarea id="service-description" name="service-description" rows="6" placeholder="Conte-nos sobre o problema, o objetivo e o prazo esperado..." required></textarea>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="modal-footer">
+              <button type="button" class="btn cancel-button" data-bs-dismiss="modal">Cancelar</button>
+              <button type="submit" class="btn submit-button">Enviar solicitação</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
 </body>
 </html>
