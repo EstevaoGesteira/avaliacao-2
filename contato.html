@@ -1,234 +1,172 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contato</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="./styles/styles.css">
-    <link rel="stylesheet" href="./styles/stylescss-contato.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Köhler Solutions</title>
+  <meta name="description" content="Fale com a Köhler Solutions por e-mail, telefone ou WhatsApp e solicite um orçamento de nuvem, servidores e redes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="./styles/main.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="./index.html">Köhler</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <div class="navbar-layout">
-            <ul class="navbar-nav">
-              <li class="nav-item">
-                <a class="nav-link" href="./index.html">Inicio</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./sobre.html">Sobre</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="./contato.html">Contato</a>
-              </li>
-            </ul>
-            <form class="navbar-search" role="search">
-              <label class="visually-hidden" for="navbar-search-input">Pesquisar</label>
-              <input id="navbar-search-input" class="form-control" type="search" placeholder="Pesquisar..." aria-label="Pesquisar">
-              <button class="btn" type="submit">Buscar</button>
-            </form>
-            <div class="navbar-actions">
-              <a class="btn navbar-btn navbar-btn-primary" href="./login.html">Login / Cadastre-se</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </nav>
-
-    <main class="contact-page">
-      <section class="contact-hero">
-        <span class="contact-eyebrow">Entre em contato</span>
-        <h1>Vamos encontrar a solução certa para sua empresa</h1>
-        <p>
-          Fale com nossa equipe para conhecer soluções em nuvem, servidores,
-          infraestrutura de rede e suporte especializado.
-        </p>
-        <button class="btn contact-cta" type="button" data-bs-toggle="modal" data-bs-target="#budgetModal">
-          Solicitar orçamento
-        </button>
-      </section>
-
-      <section class="contact-grid" aria-label="Informações de contato">
-        <article class="contact-card">
-          <span class="contact-card-icon" aria-hidden="true">@</span>
-          <div>
-            <h2>Email</h2>
-            <p>Envie sua dúvida ou solicitação para nossa equipe.</p>
-            <a href="mailto:contato@kohlersolutions.com.br">contato@kohlersolutions.com.br</a>
-          </div>
-        </article>
-
-        <article class="contact-card">
-          <span class="contact-card-icon" aria-hidden="true">☎</span>
-          <div>
-            <h2>Telefone</h2>
-            <p>Atendimento comercial de segunda a sexta, das 8h às 18h.</p>
-            <a href="tel:+551140001234">+55 (11) 4000-1234</a>
-          </div>
-        </article>
-
-        <article class="contact-card">
-          <span class="contact-card-icon" aria-hidden="true">◉</span>
-          <div>
-            <h2>WhatsApp</h2>
-            <p>Converse com um especialista e receba um atendimento rápido.</p>
-            <a href="https://wa.me/5511999991234" target="_blank" rel="noopener noreferrer">+55 (11) 99999-1234</a>
-          </div>
-        </article>
-      </section>
-
-      <section class="contact-hours">
-        <div>
-          <h2>Horário de atendimento</h2>
-          <p>Segunda a sexta: 8h às 18h</p>
-          <p>Sábado: 9h às 13h</p>
-        </div>
-        <p class="contact-note">
-          Os telefones e o endereço de email apresentados são fictícios e servem
-          apenas como exemplo para esta página.
-        </p>
-      </section>
-    </main>
-
-    <div class="modal fade" id="budgetModal" tabindex="-1" aria-labelledby="budgetModalLabel" aria-hidden="true">
-      <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
-        <div class="modal-content budget-modal">
-          <div class="modal-header">
-            <div>
-              <span class="contact-eyebrow">Solicitação de orçamento</span>
-              <h2 class="modal-title" id="budgetModalLabel">Conte-nos sobre sua empresa</h2>
-            </div>
-            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
-          </div>
-
-          <form class="budget-form">
-            <div class="modal-body">
-              <p class="form-introduction">
-                Preencha os dados abaixo para que nossa equipe possa preparar uma
-                proposta adequada às necessidades do seu negócio.
-              </p>
-
-              <fieldset>
-                <legend>Dados da empresa</legend>
-                <div class="form-grid">
-                  <div class="form-field">
-                    <label for="company-name">Razão social</label>
-                    <input id="company-name" name="company-name" type="text" required>
-                  </div>
-                  <div class="form-field">
-                    <label for="trade-name">Nome fantasia</label>
-                    <input id="trade-name" name="trade-name" type="text">
-                  </div>
-                  <div class="form-field">
-                    <label for="cnpj">CNPJ</label>
-                    <input id="cnpj" name="cnpj" type="text" inputmode="numeric" placeholder="00.000.000/0000-00" required>
-                  </div>
-                  <div class="form-field">
-                    <label for="industry">Segmento</label>
-                    <input id="industry" name="industry" type="text" placeholder="Ex.: varejo, saúde, educação" required>
-                  </div>
-                  <div class="form-field">
-                    <label for="company-size">Número de funcionários</label>
-                    <select id="company-size" name="company-size" required>
-                      <option value="" selected disabled>Selecione uma faixa</option>
-                      <option value="1-10">1 a 10</option>
-                      <option value="11-50">11 a 50</option>
-                      <option value="51-200">51 a 200</option>
-                      <option value="201-500">201 a 500</option>
-                      <option value="501+">Mais de 500</option>
-                    </select>
-                  </div>
-                  <div class="form-field">
-                    <label for="website">Site da empresa</label>
-                    <input id="website" name="website" type="url" placeholder="https://www.exemplo.com.br">
-                  </div>
-                  <div class="form-field form-field-wide">
-                    <label for="address">Endereço completo</label>
-                    <input id="address" name="address" type="text" placeholder="Rua, número, bairro, cidade, estado e CEP" required>
-                  </div>
-                </div>
-              </fieldset>
-
-              <fieldset>
-                <legend>Responsável pelo contato</legend>
-                <div class="form-grid">
-                  <div class="form-field">
-                    <label for="contact-name">Nome completo</label>
-                    <input id="contact-name" name="contact-name" type="text" required>
-                  </div>
-                  <div class="form-field">
-                    <label for="position">Cargo</label>
-                    <input id="position" name="position" type="text" required>
-                  </div>
-                  <div class="form-field">
-                    <label for="contact-email">Email</label>
-                    <input id="contact-email" name="contact-email" type="email" required>
-                  </div>
-                  <div class="form-field">
-                    <label for="contact-phone">Telefone ou WhatsApp</label>
-                    <input id="contact-phone" name="contact-phone" type="tel" inputmode="tel" required>
-                  </div>
-                </div>
-              </fieldset>
-
-              <fieldset>
-                <legend>Serviço desejado</legend>
-                <div class="form-field">
-                  <label for="service-description">Descreva o serviço que você precisa</label>
-                  <textarea id="service-description" name="service-description" rows="6" placeholder="Conte-nos sobre o problema, o objetivo e o prazo esperado..." required></textarea>
-                </div>
-              </fieldset>
-            </div>
-
-            <div class="modal-footer">
-              <button type="button" class="btn cancel-button" data-bs-dismiss="modal">Cancelar</button>
-              <button type="submit" class="btn submit-button">Enviar solicitação</button>
-            </div>
-          </form>
+  <header>
+  <nav class="navbar navbar-expand-lg sticky-top site-nav" data-bs-theme="dark" aria-label="Principal">
+    <div class="wrap d-flex flex-wrap align-items-center justify-content-between w-100">
+      <a class="navbar-brand" href="./index.html">Köhler<span>Solutions</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#servicos">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="./sobre.html">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="./contato.html">Contato</a></li>
+          </ul>
+        <div class="nav-actions">
+          <a class="btn-k ghost sm" href="./login.html#login">Entrar</a>
+          <a class="btn-k sm" href="./login.html#cadastro">Cadastre-se</a>
         </div>
       </div>
     </div>
+  </nav>
+  </header>
+  <main>
+    <section class="page-head" id="orcamento">
+      <div class="wrap">
+        <h1>Vamos encontrar a solução certa para sua empresa</h1>
+        <p>Fale com nossa equipe para conhecer soluções em nuvem, servidores, infraestrutura de rede e suporte especializado.</p>
+        <div class="actions"><button class="btn-k" type="button" data-bs-toggle="modal" data-bs-target="#budgetModal">Solicitar orçamento</button></div>
+      </div>
+    </section>
 
-    <footer class="site-footer">
-      <div class="footer-content">
-        <div class="footer-brand">
+    <section class="sec" aria-label="Canais de contato">
+      <div class="wrap grid3">
+        <article class="cc"><h2 class="h5">E-mail</h2><p>Envie sua dúvida ou solicitação para nossa equipe.</p><a href="mailto:contato@kohlersolutions.com.br">contato@kohlersolutions.com.br</a></article>
+        <article class="cc"><h2 class="h5">Telefone</h2><p>Atendimento comercial de segunda a sexta, das 8h às 18h.</p><a href="tel:+551140001234">+55 (11) 4000-1234</a></article>
+        <article class="cc"><h2 class="h5">WhatsApp</h2><p>Converse com um especialista e receba um atendimento rápido.</p><a href="https://wa.me/5511999991234" target="_blank" rel="noopener noreferrer">+55 (11) 99999-1234</a></article>
+      </div>
+    </section>
+
+    <section class="sec sec-white" aria-labelledby="faq-t">
+      <div class="wrap split" style="align-items:start">
+        <div>
+          <h2>Horário de atendimento</h2>
+          <p>Segunda a sexta: 8h às 18h<br>Sábado: 9h às 13h<br>Clientes com monitoramento contam com plantão 24 horas.</p>
+          <h3>Onde estamos</h3>
+          <p>Senac Nova Iguaçu, Nova Iguaçu/RJ.</p>
+          <div class="ratio ratio-4x3">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3679.263322282286!2d-43.453248224694256!3d-22.75560707936183!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9967a99225f96f%3A0xec20bfc8ff090b46!2sSenac%20Nova%20Igua%C3%A7u!5e0!3m2!1spt-BR!2sbr!4v1797294612321!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Mapa com a localização do Senac Nova Iguaçu"></iframe>
+          </div>
+          <p class="muted small mt-3">Telefones e e-mail apresentados são fictícios e servem apenas de exemplo.</p>
+        </div>
+        <div>
+          <h2 id="faq-t">Perguntas frequentes</h2>
+          <div class="accordion" id="faq">
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f0" aria-expanded="false" aria-controls="f0">Quanto tempo leva para receber uma proposta?</button></h3>
+            <div id="f0" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Depois do diagnóstico inicial, enviamos a proposta em até cinco dias úteis.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="false" aria-controls="f1">Vocês atendem empresas de qualquer tamanho?</button></h3>
+            <div id="f1" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Atendemos desde pequenos escritórios até médias corporações, com soluções proporcionais a cada realidade.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false" aria-controls="f2">Posso contratar apenas o suporte?</button></h3>
+            <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Sim. Há planos de suporte e monitoramento para ambientes que já existem, sem obrigação de trocar equipamentos.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false" aria-controls="f3">A migração para a nuvem interrompe a operação?</button></h3>
+            <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Não. Planejamos a migração em etapas e em horários combinados com você, para manter a empresa funcionando.</div></div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="budgetModal" tabindex="-1" aria-labelledby="budgetModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-4" id="budgetModalLabel">Solicitar orçamento</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <form>
+          <div class="modal-body">
+            <p class="muted">Preencha os dados para que possamos preparar uma proposta adequada ao seu negócio.</p>
+            <fieldset>
+              <legend>Dados da empresa</legend>
+              <div class="form-grid">
+                <div class="field"><label for="razao-social">Razão social</label><input id="razao-social" name="razao-social" type="text" required></div>
+                <div class="field"><label for="nome-fantasia">Nome fantasia</label><input id="nome-fantasia" name="nome-fantasia" type="text"></div>
+                <div class="field"><label for="cnpj">CNPJ</label><input id="cnpj" name="cnpj" type="text" required inputmode="numeric" placeholder="00.000.000/0000-00"></div>
+                <div class="field"><label for="segmento">Segmento</label><input id="segmento" name="segmento" type="text" required placeholder="Ex.: varejo, saúde, educação"></div>
+                <div class="field"><label for="porte">Número de funcionários</label><select id="porte" name="porte" required><option value="" selected disabled>Selecione uma faixa</option><option>1 a 10</option><option>11 a 50</option><option>51 a 200</option><option>201 a 500</option><option>Mais de 500</option></select></div>
+                <div class="field"><label for="site">Site da empresa</label><input id="site" name="site" type="url" placeholder="https://www.exemplo.com.br"></div>
+                <div class="field wide"><label for="endereco">Endereço completo</label><input id="endereco" name="endereco" type="text" required placeholder="Rua, número, bairro, cidade, estado e CEP"></div>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Responsável pelo contato</legend>
+              <div class="form-grid">
+                <div class="field"><label for="nome">Nome completo</label><input id="nome" name="nome" type="text" required autocomplete="name"></div>
+                <div class="field"><label for="cargo">Cargo</label><input id="cargo" name="cargo" type="text" required></div>
+                <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+                <div class="field"><label for="telefone">Telefone ou WhatsApp</label><input id="telefone" name="telefone" type="tel" required autocomplete="tel"></div>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Serviço desejado</legend>
+              <div class="field"><label for="servico">Descreva o que você precisa</label><textarea id="servico" name="servico" rows="5" placeholder="Conte o problema, o objetivo e o prazo esperado" required></textarea></div>
+            </fieldset>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn-k outline" data-bs-dismiss="modal">Cancelar</button>
+            <button type="submit" class="btn-k">Enviar solicitação</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
           <a class="footer-logo" href="./index.html">Köhler Solutions</a>
           <p>Soluções em nuvem, servidores e redes para empresas que precisam de tecnologia confiável.</p>
         </div>
-
-        <nav class="footer-nav" aria-label="Links do rodapé">
+        <nav aria-label="Links do rodapé">
           <h2>Navegação</h2>
           <a href="./index.html">Início</a>
           <a href="./sobre.html">Sobre</a>
           <a href="./contato.html">Contato</a>
-          <a href="./login.html">Login / Cadastre-se</a>
+          <a href="./login.html">Entrar / Cadastre-se</a>
         </nav>
-
-        <address class="footer-contact">
+        <address>
           <h2>Contato</h2>
           <a href="mailto:contato@kohlersolutions.com.br">contato@kohlersolutions.com.br</a>
           <a href="tel:+551140001234">+55 (11) 4000-1234</a>
           <a href="https://wa.me/5511999991234" target="_blank" rel="noopener noreferrer">WhatsApp: +55 (11) 99999-1234</a>
         </address>
-
-        <div class="footer-hours">
+        <div>
           <h2>Atendimento</h2>
           <p>Segunda a sexta: 8h às 18h</p>
           <p>Sábado: 9h às 13h</p>
+          <p>Monitoramento: 24 horas</p>
         </div>
       </div>
-
       <div class="footer-bottom">
         <p>&copy; 2026 Köhler Solutions. Todos os direitos reservados.</p>
-        <p>Os dados de contato apresentados são fictícios.</p>
+        <p>Empresa e dados de contato fictícios, criados para fins didáticos.</p>
+        <p class="credits">Site desenvolvido por Estevão, Eduardo, Phellipe, Lucas e Graziele.</p>
       </div>
-    </footer>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous" defer></script>
 </body>
 </html>

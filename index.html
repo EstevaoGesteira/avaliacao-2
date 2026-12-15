@@ -1,100 +1,145 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Köhler Solutions</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="./styles/styles.css">
-    <link rel="stylesheet" href="./styles/stylescss-index.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Köhler Solutions | Nuvem, servidores e redes para empresas</title>
+  <meta name="description" content="Soluções em nuvem, servidores e redes para empresas que precisam de tecnologia confiável. Diagnóstico, implantação e suporte contínuo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="./styles/main.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="./index.html">Köhler</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <div class="navbar-layout">
-        <ul class="navbar-nav">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="./index.html">Inicio</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="./sobre.html">Sobre</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="./contato.html">Contato</a>
-          </li>
-        </ul>
-        <form class="navbar-search" role="search">
-          <label class="visually-hidden" for="navbar-search-input">Pesquisar</label>
-          <input id="navbar-search-input" class="form-control" type="search" placeholder="Pesquisar..." aria-label="Pesquisar">
-          <button class="btn" type="submit">Buscar</button>
-        </form>
-        <div class="navbar-actions">
-          <a class="btn navbar-btn navbar-btn-primary" href="./login.html">Login / Cadastre-se</a>
+  <header>
+  <nav class="navbar navbar-expand-lg sticky-top site-nav" data-bs-theme="dark" aria-label="Principal">
+    <div class="wrap d-flex flex-wrap align-items-center justify-content-between w-100">
+      <a class="navbar-brand" href="./index.html">Köhler<span>Solutions</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="./index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#servicos">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="./sobre.html">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contato.html">Contato</a></li>
+          </ul>
+        <div class="nav-actions">
+          <a class="btn-k ghost sm" href="./login.html#login">Entrar</a>
+          <a class="btn-k sm" href="./login.html#cadastro">Cadastre-se</a>
         </div>
       </div>
     </div>
-  </div>
-</nav>
-<h1 class="nome">Köhler Solutions</h1>
-<p>Soluções em nuvem, servidores e redes.</p>
-<div class="card" style="width: 18rem;">
-  <img src="./media/nuvem.jfif" class="card-img-top" alt="nuvem">
-  <div class="card-body">
-    <p class="card-text">Soluções inteligentes em armazenamento de nuvem, com soluções práticas e eficientes, para todas as suas necessidades.</p>
-  </div>
-</div>
-<div class="card" style="width: 18rem;">
-  <img src="./media/servidores.jfif" class="card-img-top" alt="servidores">
-  <div class="card-body">
-    <p class="card-text">Soluções robustas em servidores, com desempenho otimizado e confiabilidade garantida para suas operações críticas.</p>
-  </div>
-</div>
-<div class="card" style="width: 18rem;">
-  <img src="./media/redes.jpg" class="card-img-top" alt="redes">
-  <div class="card-body">
-    <p class="card-text">Soluções em redes, com conectividade confiável e desempenho otimizado para atender às demandas modernas.</p>
-  </div>
-</div>
+  </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Nuvem, servidores e redes para o seu negócio não parar</h1>
+        <p>Projetamos, implantamos e monitoramos a infraestrutura de TI de pequenas e médias empresas, com custo claro e suporte de quem conhece o seu ambiente.</p>
+        <div class="actions">
+          <a class="btn-k" href="./contato.html#orcamento">Solicitar orçamento</a>
+          <a class="btn-k ghost" href="#servicos">Conheça os serviços</a>
+        </div>
+      </div>
+    </section>
 
-<footer class="site-footer">
-  <div class="footer-content">
-    <div class="footer-brand">
-      <a class="footer-logo" href="./index.html">Köhler Solutions</a>
-      <p>Soluções em nuvem, servidores e redes para empresas que precisam de tecnologia confiável.</p>
+    <section class="sec" id="servicos" aria-labelledby="servicos-t">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="servicos-t">Três frentes de infraestrutura, um único time</h2>
+          <p>Você fala com uma só equipe, do primeiro diagnóstico ao suporte do dia a dia.</p>
+        </div>
+        <div class="grid3">
+          <article class="card-s">
+            <img src="./media/nuvem.jpg" alt="Corredor de data center com ícone de nuvem iluminado" width="662" height="463" loading="lazy">
+            <div class="body"><span class="tag">Nuvem</span><h3>Armazenamento e computação em nuvem</h3><p>Migração planejada, backup automático e ambientes que crescem junto com a empresa.</p><ul class="ticks"><li>Migração sem parar a operação</li><li>Backup e recuperação de desastres</li><li>Controle mensal de custos</li></ul></div>
+          </article>
+          <article class="card-s">
+            <img src="./media/servidores.jpg" alt="Racks de servidores em um data center" width="679" height="452" loading="lazy">
+            <div class="body"><span class="tag">Servidores</span><h3>Servidores robustos e confiáveis</h3><p>Instalação, virtualização e manutenção para operações críticas que não podem ficar fora do ar.</p><ul class="ticks"><li>Alta disponibilidade e redundância</li><li>Virtualização e consolidação</li><li>Monitoramento remoto 24 horas</li></ul></div>
+          </article>
+          <article class="card-s">
+            <img src="./media/redes.jpg" alt="Switch de rede com cabos azuis conectados" width="1080" height="1080" loading="lazy">
+            <div class="body"><span class="tag">Redes</span><h3>Redes corporativas seguras</h3><p>Cabeamento estruturado, Wi-Fi gerenciado e segmentação para conectar todas as unidades.</p><ul class="ticks"><li>Cobertura Wi-Fi sem pontos cegos</li><li>Segmentação e firewall</li><li>Acesso remoto seguro (VPN)</li></ul></div>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-white" aria-labelledby="dif-t">
+      <div class="wrap split">
+        <img src="./media/cabos-fibra.jpg" alt="Cabos de fibra óptica conectados em um painel de rede" width="1000" height="667" loading="lazy">
+        <div>
+          <h2 id="dif-t">Por que escolher a Köhler</h2>
+          <div class="pts">
+            <div><h3>Diagnóstico antes da proposta</h3><p>Analisamos o que você já tem para propor somente o que faz sentido.</p></div>
+            <div><h3>Preço claro</h3><p>Escopo, prazo e valores combinados por escrito, sem surpresas na fatura.</p></div>
+            <div><h3>Suporte que responde</h3><p>Chamados acompanhados por técnicos que conhecem o seu ambiente.</p></div>
+            <div><h3>Segurança em camadas</h3><p>Backup, controle de acesso e monitoramento desde o primeiro dia.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="proc-t">
+      <div class="wrap">
+        <div class="sec-head"><h2 id="proc-t">Como trabalhamos</h2><p>Um processo em quatro etapas, com entregas que você acompanha do começo ao fim.</p></div>
+        <ol class="steps">
+          <li><h3>Diagnóstico</h3><p>Levantamos equipamentos, redes, riscos e necessidades da empresa.</p></li>
+          <li><h3>Projeto</h3><p>Desenhamos a solução e apresentamos escopo, prazo e investimento.</p></li>
+          <li><h3>Implantação</h3><p>Instalamos e migramos em horários que não atrapalham a operação.</p></li>
+          <li><h3>Suporte contínuo</h3><p>Monitoramos, atualizamos e atendemos chamados de forma recorrente.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" aria-label="Indicadores da empresa"><div class="wrap stats"><div><strong>150+</strong><span>projetos entregues</span></div><div><strong>98%</strong><span>clientes satisfeitos</span></div><div><strong>24/7</strong><span>monitoramento</span></div><div><strong>8 anos</strong><span>de mercado</span></div></div></section>
+    <section class="sec cta">
+      <div class="wrap">
+        <h2>Vamos conversar sobre a infraestrutura da sua empresa?</h2>
+        <p>Conte o que você precisa e receba uma proposta sob medida.</p>
+        <a class="btn-k" href="./contato.html#orcamento">Solicitar orçamento</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="footer-logo" href="./index.html">Köhler Solutions</a>
+          <p>Soluções em nuvem, servidores e redes para empresas que precisam de tecnologia confiável.</p>
+        </div>
+        <nav aria-label="Links do rodapé">
+          <h2>Navegação</h2>
+          <a href="./index.html">Início</a>
+          <a href="./sobre.html">Sobre</a>
+          <a href="./contato.html">Contato</a>
+          <a href="./login.html">Entrar / Cadastre-se</a>
+        </nav>
+        <address>
+          <h2>Contato</h2>
+          <a href="mailto:contato@kohlersolutions.com.br">contato@kohlersolutions.com.br</a>
+          <a href="tel:+551140001234">+55 (11) 4000-1234</a>
+          <a href="https://wa.me/5511999991234" target="_blank" rel="noopener noreferrer">WhatsApp: +55 (11) 99999-1234</a>
+        </address>
+        <div>
+          <h2>Atendimento</h2>
+          <p>Segunda a sexta: 8h às 18h</p>
+          <p>Sábado: 9h às 13h</p>
+          <p>Monitoramento: 24 horas</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Köhler Solutions. Todos os direitos reservados.</p>
+        <p>Empresa e dados de contato fictícios, criados para fins didáticos.</p>
+        <p class="credits">Site desenvolvido por Estevão, Eduardo, Phellipe, Lucas e Graziele.</p>
+      </div>
     </div>
-
-    <nav class="footer-nav" aria-label="Links do rodapé">
-      <h2>Navegação</h2>
-      <a href="./index.html">Início</a>
-      <a href="./sobre.html">Sobre</a>
-      <a href="./contato.html">Contato</a>
-      <a href="./login.html">Login / Cadastre-se</a>
-    </nav>
-
-    <address class="footer-contact">
-      <h2>Contato</h2>
-      <a href="mailto:contato@kohlersolutions.com.br">contato@kohlersolutions.com.br</a>
-      <a href="tel:+551140001234">+55 (11) 4000-1234</a>
-      <a href="https://wa.me/5511999991234" target="_blank" rel="noopener noreferrer">WhatsApp: +55 (11) 99999-1234</a>
-    </address>
-
-    <div class="footer-hours">
-      <h2>Atendimento</h2>
-      <p>Segunda a sexta: 8h às 18h</p>
-      <p>Sábado: 9h às 13h</p>
-    </div>
-  </div>
-
-  <div class="footer-bottom">
-    <p>&copy; 2026 Köhler Solutions. Todos os direitos reservados.</p>
-    <p>Os dados de contato apresentados são fictícios.</p>
-  </div>
-</footer>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous" defer></script>
 </body>
 </html>
